@@ -1,0 +1,74 @@
+const flexMessage = {
+    type: "flex",
+    altText: "📚 ห้องสมุด ประชาสัมพันธ์การส่งคลิปวิดีโอแนะนำหนังสือน่าอ่าน",
+    contents: {
+        type: "carousel",
+        contents: [
+            {
+                type: "bubble",
+                body: {
+                    type: "box",
+                    layout: "vertical",
+                    paddingAll: "none",
+                    contents: [
+                        {
+                            type: "image",
+                            url: "https://img5.pic.in.th/file/secure-sv1/360x450px-ezgif.com-gif-to-apng-converter.png",
+                            size: "full",
+                            animated: true,
+                            aspectMode: "cover",
+                            aspectRatio: "2.3:3"
+                        },
+                        {
+                            type: "button",
+                            action: {
+                                type: "uri",
+                                uri: "http://linecorp.com/",
+                                label: " "
+                            },
+                            position: "absolute",
+                            offsetTop: "85%",
+                            offsetStart: "15%",
+                            offsetEnd: "18%"
+                        }
+                    ],
+                    position: "relative"
+                }
+            },
+
+            {
+                type: "bubble",
+                hero: {
+                    type: "image",
+                    url: "https://storage.naiin.com/system/application/bookstore/resource/product/202306/583056/1000260464_front_XXL.jpg",
+                    size: "full",
+                    aspectMode: "cover",
+                    aspectRatio: "2.9:3",
+                    animated: true
+                },
+                body: {
+                    type: "box",
+                    layout: "vertical",
+                    backgroundColor: "#9370DB",
+                    contents: [
+                        {
+                            type: "text",
+                            text: "ชื่อหนังสือ",
+                            weight: "bold",
+                            size: "md",
+                            color: "#4A148C",
+                            wrap: true
+                        },
+                        {
+                            type: "text",
+                            text: "แนะนำโดย : ",
+                            size: "sm",
+                            color: "#6A1B9A",
+                            wrap: true
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+};
